@@ -1,0 +1,304 @@
+{
+ "C0a": {
+  "engine": {},
+  "rule": "fcfs",
+  "preload": "off",
+  "ttl_q": 0
+ },
+ "C0b": {
+  "engine": {},
+  "rule": "zprime",
+  "preload": "off",
+  "ttl_q": 0
+ },
+ "C1": {
+  "engine": {
+   "hold": "pin",
+   "pin_boost": true
+  },
+  "rule": "task_fcfs",
+  "preload": "off",
+  "ttl_q": 0.9
+ },
+ "C2": {
+  "engine": {
+   "admission": "prefix"
+  },
+  "rule": "plas",
+  "preload": "off",
+  "ttl_q": 0
+ },
+ "C2p": {
+  "engine": {
+   "admission": "prefix"
+  },
+  "rule": "area",
+  "preload": "off",
+  "ttl_q": 0
+ },
+ "C3": {
+  "engine": {
+   "admission": "prefix"
+  },
+  "rule": "zprime",
+  "preload": "off",
+  "ttl_q": 0
+ },
+ "C3f": {
+  "engine": {
+   "admission": "prefix"
+  },
+  "rule": "task_fcfs",
+  "preload": "off",
+  "ttl_q": 0
+ },
+ "C3p": {
+  "engine": {
+   "admission": "prefix",
+   "prefill_top1": true
+  },
+  "rule": "zprime",
+  "preload": "off",
+  "ttl_q": 0
+ },
+ "C4": {
+  "engine": {
+   "admission": "prefix",
+   "preload_gate": true,
+   "protect_queued": true
+  },
+  "rule": "zprime",
+  "preload": "low",
+  "ttl_q": 0
+ },
+ "C5": {
+  "engine": {
+   "admission": "prefix",
+   "preload_gate": true,
+   "protect_queued": true,
+   "hold": "ttl"
+  },
+  "rule": "zprime",
+  "preload": "low",
+  "ttl_q": 0.9
+ },
+ "C5pin": {
+  "engine": {
+   "admission": "prefix",
+   "preload_gate": true,
+   "protect_queued": true,
+   "hold": "pin"
+  },
+  "rule": "zprime",
+  "preload": "low",
+  "ttl_q": 0.9
+ },
+ "C6": {
+  "engine": {
+   "hold": "ttl",
+   "protect_queued": true
+  },
+  "rule": "zprime",
+  "preload": "off",
+  "ttl_q": 0.9
+ },
+ "C7": {
+  "engine": {
+   "hold": "pin",
+   "pin_boost": true
+  },
+  "rule": "zprime",
+  "preload": "off",
+  "ttl_q": 0.9
+ },
+ "C1s": {
+  "engine": {},
+  "rule": "task_fcfs",
+  "preload": "off",
+  "ttl_q": 0
+ },
+ "A1": {
+  "engine": {},
+  "rule": "zprime_age",
+  "preload": "off",
+  "ttl_q": 0,
+  "kappa": 1
+ },
+ "A2": {
+  "engine": {},
+  "rule": "zprime_age",
+  "preload": "off",
+  "ttl_q": 0,
+  "kappa": 2
+ },
+ "A4": {
+  "engine": {},
+  "rule": "zprime_age",
+  "preload": "off",
+  "ttl_q": 0,
+  "kappa": 4
+ },
+ "A8": {
+  "engine": {},
+  "rule": "zprime_age",
+  "preload": "off",
+  "ttl_q": 0,
+  "kappa": 8
+ },
+ "C2s": {
+  "engine": {},
+  "rule": "plas",
+  "preload": "off",
+  "ttl_q": 0
+ },
+ "C2ps": {
+  "engine": {},
+  "rule": "area",
+  "preload": "off",
+  "ttl_q": 0
+ },
+ "C8": {
+  "engine": {},
+  "rule": "gpu_work",
+  "preload": "off",
+  "ttl_q": 0
+ },
+ "C9": {
+  "engine": {},
+  "rule": "zprime_nokick",
+  "preload": "off",
+  "ttl_q": 0
+ },
+ "Pz": {
+  "engine": {},
+  "rule": "zpred",
+  "preload": "off",
+  "ttl_q": 0
+ },
+ "Pg": {
+  "engine": {},
+  "rule": "gittins",
+  "preload": "off",
+  "ttl_q": 0
+ },
+ "Po": {
+  "engine": {},
+  "rule": "oracle",
+  "preload": "off",
+  "ttl_q": 0
+ },
+ "Pa4": {
+  "engine": {},
+  "rule": "zpred_age",
+  "preload": "off",
+  "ttl_q": 0,
+  "kappa": 4
+ },
+ "Pa8": {
+  "engine": {},
+  "rule": "zpred_age",
+  "preload": "off",
+  "ttl_q": 0,
+  "kappa": 8
+ },
+ "Pa16": {
+  "engine": {},
+  "rule": "zpred_age",
+  "preload": "off",
+  "ttl_q": 0,
+  "kappa": 16
+ },
+ "C3x": {
+  "engine": {
+   "admission": "prefix"
+  },
+  "rule": "zprime",
+  "preload": "off",
+  "ttl_q": 0,
+  "serve_args": "--kv-offloading-backend native --kv-offloading-size 16"
+ },
+ "C0bx": {
+  "engine": {},
+  "rule": "zprime",
+  "preload": "off",
+  "ttl_q": 0,
+  "serve_args": "--kv-offloading-backend native --kv-offloading-size 16"
+ },
+ "C1c": {
+  "engine": {
+   "hold": "pin",
+   "pin_boost": true,
+   "ttl_model": "continuum"
+  },
+  "rule": "task_fcfs",
+  "preload": "off",
+  "ttl_q": 0.9
+ },
+ "C2q": {
+  "engine": {},
+  "rule": "mlfq",
+  "preload": "off",
+  "ttl_q": 0
+ },
+ "C2pl": {
+  "engine": {
+   "hold": "pin",
+   "starve_iters": 100
+  },
+  "rule": "lamps",
+  "preload": "off",
+  "ttl_q": 0
+ },
+ "T1": {
+  "engine": {},
+  "rule": "zprime_nomem",
+  "preload": "off",
+  "ttl_q": 0
+ },
+ "T2": {
+  "engine": {},
+  "rule": "mem_kick",
+  "preload": "off",
+  "ttl_q": 0
+ },
+ "T3": {
+  "engine": {},
+  "rule": "out_x_ctx",
+  "preload": "off",
+  "ttl_q": 0
+ },
+ "T4": {
+  "engine": {},
+  "rule": "ctx_tokens",
+  "preload": "off",
+  "ttl_q": 0
+ },
+ "A2x": {
+  "engine": {
+   "admission": "prefix"
+  },
+  "rule": "zprime_age",
+  "preload": "off",
+  "ttl_q": 0,
+  "kappa": 2,
+  "serve_args": "--kv-offloading-backend native --kv-offloading-size 16"
+ },
+ "C0ax": {
+  "engine": {},
+  "rule": "fcfs",
+  "preload": "off",
+  "ttl_q": 0,
+  "serve_args": "--kv-offloading-backend native --kv-offloading-size 16"
+ },
+ "C1cx": {
+  "engine": {
+   "hold": "pin",
+   "pin_boost": true,
+   "ttl_model": "continuum"
+  },
+  "rule": "task_fcfs",
+  "preload": "off",
+  "ttl_q": 0.9,
+  "serve_args": "--kv-offloading-backend native --kv-offloading-size 16"
+ }
+}
